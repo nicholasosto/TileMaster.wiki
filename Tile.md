@@ -1,6 +1,8 @@
 # Base Class
 ## Method List
-* [[Tile() | display]]
+* [[Tile() | tile_constructor]]
+* [[setColor() | tile_setColor]]
+* [[display() | tile_display]]
 ## Tile
 * **Constructor**  - No detail needed  
 `Tile(float x, float y, float tile_width, float tile_height)`
