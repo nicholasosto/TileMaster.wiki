@@ -1,7 +1,9 @@
 # Base Class
 ## Tile
-* Constructor  
+* **Constructor**  - No detail needed  
 `Tile(float x, float y, float tile_width, float tile_height)`
-* Set Color  
+* **Set Color**  - No detail needed  
 `void setColor(float r, float g, float b, float t)`
+* **Display**  - No detail needed  
+`void display()`
 
