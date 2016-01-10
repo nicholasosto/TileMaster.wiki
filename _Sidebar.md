@@ -1,1 +1,1 @@
-[Google](http://www.google.com)
+[Tile Class](https://github.com/nicholasosto/TileMaster/wiki/Class---Tile)
