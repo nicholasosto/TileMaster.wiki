@@ -1,4 +1,6 @@
 # Base Class
+## Method List
+* [[Tile() | display]]
 ## Tile
 * **Constructor**  - No detail needed  
 `Tile(float x, float y, float tile_width, float tile_height)`
