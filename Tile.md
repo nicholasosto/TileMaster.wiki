@@ -1,11 +1,5 @@
 # Base Class
 ## Method List
-* [[Tile() | tile_constructor]]
-## Tile
-* **Constructor**  - No detail needed  
-`Tile(float x, float y, float tile_width, float tile_height)`
-* **Set Color**  - No detail needed  
-`void setColor(float r, float g, float b, float t)`
-* **Display**  - No detail needed  
-`void display()`
-
+* `Tile(float x, float y, float tile_width, float tile_height)`
+* `void setColor(float r, float g, float b, float t)`
+* `void display()`
